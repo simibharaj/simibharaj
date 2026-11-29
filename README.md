@@ -1,6 +1,6 @@
 ### Simi Bharaj
 
-UI/UX design engineer. I build AI agents, workflows and interfaces that make complex systems simple.
+Forward deployed engineer. I build AI agents, workflows and interfaces that make complex systems simple.
 
 I design and run my own scheduled AI agent workflows for research, publishing and day-to-day operations, and I ship small, tested tools from that work here.
 

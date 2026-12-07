@@ -1,18 +1,13 @@
-### Simi Bharaj
+<!-- Every card is an SVG drawn by scripts/render_cards.py (run: python3 scripts/render_cards.py cards) from real GitHub contributions and simibharaj.me's public numbers, refreshed daily. Keep this block free of blank lines. -->
+<div align="center">
+<a href="https://simibharaj.me"><img src="./cards/hero.svg" width="100%" alt="Simi Bharaj. Forward Deployed Engineer. Making intelligence operational." /></a><br>
+<img src="./cards/heatmap.svg" width="100%" alt="Daily activity drawn as a pulse, refreshed daily" /><br>
+<img src="./cards/activity.svg" width="100%" alt="Contributions since Oct 1, 2026, growing over time, with longest streak and busiest day" /><br>
+<a href="https://simibharaj.me/#build"><img src="./cards/build.svg" width="33.333%" alt="BUILD" /></a><a href="https://aiimo.substack.com"><img src="./cards/write.svg" width="33.333%" alt="WRITE" /></a><a href="https://simibharaj.me"><img src="./cards/agents.svg" width="33.333%" alt="OPERATE" /></a><br>
+<img src="./cards/title-shipping.svg" width="100%" alt="What I'm shipping" /><br>
+<a href="https://github.com/simibharaj/agent-structured-output-validator"><img src="./cards/repo-agent-structured-output-validator.svg" width="33.333%" alt="agent-structured-output-validator" /></a><a href="https://github.com/simibharaj/lead-pipeline-orchestrator"><img src="./cards/repo-lead-pipeline-orchestrator.svg" width="33.333%" alt="lead-pipeline-orchestrator" /></a><a href="https://github.com/simibharaj/aiimo"><img src="./cards/repo-aiimo.svg" width="33.333%" alt="aiimo" /></a>
+</div>
 
-Forward deployed engineer. I build AI agents, workflows and interfaces that make complex systems simple.
-
-I design and run my own scheduled AI agent workflows for research, publishing and day-to-day operations, and I ship small, tested tools from that work here.
-
-**Selected work**
-
-- [agent-structured-output-validator](https://github.com/simibharaj/agent-structured-output-validator): validates LLM output against a typed Pydantic schema and re-prompts with the errors. Python, 40 tests, CI.
-- [lead-pipeline-orchestrator](https://github.com/simibharaj/lead-pipeline-orchestrator): turns messy inbound lead payloads into clean, scored CRM records. TypeScript, Jest, Node LTS matrix.
-- [aiimo](https://github.com/simibharaj/aiimo): the interactive editions of my newsletter *ai, in my opinion*. Phone-first HTML/CSS/JS, a new one every week.
-- [retirement-income-calculator](https://simibharaj.github.io/retirement-income-calculator/): accessible calculator with live validation and screen-reader announcements. JavaScript.
-- [monte-carlo-portfolio-simulator](https://github.com/simibharaj/monte-carlo-portfolio-simulator): educational simulation of capped and floored returns, fees and inflation. Python, numpy, pytest.
-- [ai-usage-archive](https://github.com/simibharaj/ai-usage-archive): the system I use to archive my AI work across ChatGPT, Claude, Gemini, Perplexity and Polar.
-
-**Languages:** Python, TypeScript, JavaScript, HTML/CSS, SQL, C++, Java
-
-**Elsewhere:** [simibharaj.me](https://simibharaj.me) · [ai, in my opinion](https://aiimo.substack.com) · [LinkedIn](https://www.linkedin.com/in/simibharaj)
+<p align="center">
+<a href="https://simibharaj.me">simibharaj.me</a> &nbsp;/&nbsp; <a href="https://linkedin.com/in/simibharaj">linkedin</a> &nbsp;/&nbsp; <a href="https://aiimo.substack.com">ai, in my opinion</a>
+</p>

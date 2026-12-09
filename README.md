@@ -11,3 +11,5 @@
 <p align="center">
 <a href="https://simibharaj.me">simibharaj.me</a> &nbsp;/&nbsp; <a href="https://linkedin.com/in/simibharaj">linkedin</a> &nbsp;/&nbsp; <a href="https://aiimo.substack.com">ai, in my opinion</a>
 </p>
+
+<p align="center"><sub>my daily agents run in <a href="https://ref.polarbrowser.com/simi-github">polar</a> &nbsp;·&nbsp; affiliate link: i may earn a commission if you subscribe, at no extra cost to you.</sub></p>

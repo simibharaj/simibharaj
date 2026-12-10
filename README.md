@@ -1,4 +1,4 @@
-<!-- Every card is an SVG drawn by scripts/render_cards.py (run: python3 scripts/render_cards.py cards) from real GitHub contributions and simibharaj.me's public numbers, refreshed daily. Keep this block free of blank lines. -->
+<!-- Every card is an SVG drawn by scripts/render_cards.py (run: python3 scripts/render_cards.py cards) from real GitHub contributions and simibharaj.me's public numbers, refreshed daily by .github/workflows/cards.yml. Keep this block free of blank lines. -->
 <div align="center">
 <a href="https://simibharaj.me"><img src="./cards/hero.svg" width="100%" alt="Simi Bharaj. Forward Deployed Engineer. Making intelligence operational." /></a><br>
 <img src="./cards/heatmap.svg" width="100%" alt="Daily activity drawn as a pulse, refreshed daily" /><br>

@@ -1,0 +1,69 @@
+name: Refresh profile cards
+
+# Redraws the profile cards from public numbers: GitHub contributions, and the
+# counts on simibharaj.me (builds, agents, newsletter subscribers, editions).
+# Runs after the site's own daily data refresh, so a new edition or a new
+# subscriber count reaches this profile within a day without anyone touching it.
+#
+# It commits only when a number a reader sees has changed (editions, subscribers,
+# builds, agents), or when the activity charts are a week old. No empty daily commits.
+
+on:
+  schedule:
+    - cron: "47 10 * * *"   # daily, 5:47 AM Eastern (6:47 during daylight time), after the site's 5:17 data refresh
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/cards.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cards
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Draw the cards from live numbers
+        run: python3 scripts/render_cards.py cards
+      - name: Decide whether anything a reader sees has changed
+        id: diff
+        env:
+          FORCE: ${{ github.event_name != 'schedule' }}
+        run: |
+          python3 - <<'EOF'
+          import datetime as dt, json, os, subprocess
+          new = json.load(open("cards/stats.json"))
+          raw = subprocess.run(["git", "show", "HEAD:cards/stats.json"], capture_output=True, text=True).stdout
+          old = json.loads(raw) if raw.strip() else {}
+          names = {"editions": "editions", "subs": "subscribers", "builds": "builds", "agents": "agents"}
+          changed = [f"{new[k]} {names[k]}" for k in names if new.get(k) != old.get(k)]
+          age = (dt.date.fromisoformat(new["updated"]) - dt.date.fromisoformat(old.get("updated", "2000-01-01"))).days
+          if changed:
+              msg = "Refresh profile cards: " + ", ".join(changed)
+          elif age >= 7 or os.environ.get("FORCE") == "true":
+              msg = "Refresh profile cards"
+          else:
+              msg = ""
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"message={msg}\n")
+          print(msg or "nothing a reader sees has changed; no commit")
+          EOF
+      - name: Commit as Simi
+        if: steps.diff.outputs.message != ''
+        env:
+          MESSAGE: ${{ steps.diff.outputs.message }}
+        run: |
+          git config user.name "simibharaj"
+          git config user.email "79777990+simibharaj@users.noreply.github.com"
+          git add cards
+          if git diff --cached --quiet; then echo "cards already current"; exit 0; fi
+          git commit -m "$MESSAGE"
+          git push

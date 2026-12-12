@@ -1,12 +1,12 @@
 {
- "total": 420,
- "active": 50,
- "days": 71,
- "busiest": 43,
+ "total": 454,
+ "active": 52,
+ "days": 73,
+ "busiest": 48,
  "best": 14,
  "builds": 130,
  "agents": 60,
  "subs": 232,
  "editions": 8,
- "updated": "2026-12-10"
+ "updated": "2026-12-12"
 }
